@@ -33,7 +33,7 @@
                     }
                 };
             }}
-            class="w-1/8 max-w-xs space-y-4"
+            class="w-1/2 max-w-xs space-y-4 sm:w-1/8"
         >
             <div class="flex items-center gap-2">
                 <Input

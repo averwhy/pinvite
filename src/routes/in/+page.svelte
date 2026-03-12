@@ -63,7 +63,7 @@
     });
 </script>
 
-<div class="flex min-h-svh items-center justify-center px-6">
+<div class="flex min-h-svh items-center justify-center p-6">
     <div class="w-full max-w-md space-y-8 text-center">
         <h1 class="text-4xl font-bold tracking-tight">
             {displayed[0]}<span
